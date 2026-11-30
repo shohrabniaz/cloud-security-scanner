@@ -1,5 +1,3 @@
-# Draft only — not pushed. [TO CONFIRM] a version tag; none was recorded in the
-# files inspected for this audit. date-released is the repository creation date.
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Cloud Security Scanner"
