@@ -1,0 +1,23 @@
+# Draft only — not pushed. [TO CONFIRM] a version tag; none was recorded in the
+# files inspected for this audit. date-released is the repository creation date.
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Cloud Security Scanner"
+date-released: "2026-06-02"
+url: "https://github.com/shohrabniaz/cloud-security-scanner"
+repository-code: "https://github.com/shohrabniaz/cloud-security-scanner"
+license: MIT
+type: software
+authors:
+  - family-names: Niaz
+    given-names: Shohrab Hossen
+    orcid: "https://orcid.org/0009-0003-3036-4382"
+    email: niaz@shohrabniaz.com
+abstract: >-
+  A lightweight Azure security posture scanner that evaluates a small set of
+  misconfiguration checks through the Azure CLI and reports table, JSON, or SARIF output.
+keywords:
+  - Azure
+  - cloud security
+  - misconfiguration
+  - posture assessment
